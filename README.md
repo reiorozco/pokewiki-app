@@ -1,3 +1,34 @@
+<h1 align="center">⚡ PokéWiki</h1>
+
+<p align="center">
+  Full-stack Pokémon SPA — search, filter and create Pokémon, built with React, Redux, Node/Express and Sequelize.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge"/>
+</p>
+
+## ✨ Features
+
+- 🔍 Search and filter Pokémon by type and attributes
+- ➕ Create custom Pokémon (persisted in the database)
+- 📄 Pagination and detail views
+- 🔗 REST API with Express + Sequelize ORM
+- 🗄️ PostgreSQL persistence
+
+## 🛠️ Tech Stack
+
+- **Client:** React · Redux
+- **Server:** Node.js · Express · Sequelize
+- **Database:** PostgreSQL
+
+---
+
 <p align='left'>
     <img src='https://static.wixstatic.com/media/85087f_0d84cbeaeb824fca8f7ff18d7c9eaafd~mv2.png/v1/fill/w_160,h_30,al_c,q_85,usm_0.66_1.00_0.01/Logo_completo_Color_1PNG.webp'  alt="portada"/>
 </p>
